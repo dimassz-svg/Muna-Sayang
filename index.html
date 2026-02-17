@@ -1,0 +1,139 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary Muna Sayang</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    
+    <style>
+        body { 
+            font-family: 'Quicksand', sans-serif; 
+            /* Background utama bunga sakura */
+            background: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)), 
+                        url('https://images.unsplash.com/photo-1522383225653-ed111181a951?q=80&w=2000');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+        .font-romantic { font-family: 'Dancing Script', cursive; }
+        
+        /* Animasi Kelopak Sakura Berguguran */
+        .sakura {
+            position: fixed; background-color: #ffb7c5;
+            border-radius: 100% 0 100% 0; opacity: 0.7;
+            pointer-events: none; z-index: 50; animation: fall linear infinite;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-10vh) translateX(0) rotate(0deg); }
+            100% { transform: translateY(110vh) translateX(100px) rotate(360deg); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 193, 0.5);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <div id="sakura-container"></div>
+
+    <section class="h-screen flex flex-col items-center justify-center text-center px-4">
+        <div class="glass-card p-10 rounded-full shadow-2xl animate-fade-in">
+            <h1 class="text-pink-600 text-6xl md:text-8xl font-romantic mb-4">Happy Anniversary Muna Sayang</h1>
+            <p class="text-gray-700 text-lg md:text-xl tracking-widest uppercase font-bold">Always Loving youu</p>
+        </div>
+        
+        <div class="mt-10 glass-card p-4 rounded-3xl shadow-lg">
+            <p class="text-xs text-pink-500 mb-2 font-bold font-romantic text-lg">🎵 Dari aku Ayy:</p>
+            <audio controls class="h-8">
+                <source src="MUNA_SAYANG.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-5xl font-romantic text-pink-500 mb-10 text-center drop-shadow-sm">Aku suka kali sama foto ini Ayy</h2>
+        <div class="swiper photoSwiper rounded-3xl shadow-2xl border-[10px] border-white">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src=Muna1.jpg class="w-full h-[500px] object-cover"></div>
+                <div class="swiper-slide"><img src= Muna2.jpg class="w-full h-[500px] object-cover"></div>
+                <div class="swiper-slide"><img src=Muna3.jpg class="w-full h-[500px] object-cover"></div>
+            </div>
+            <div class="swiper-button-next text-pink-500"></div>
+            <div class="swiper-button-prev text-pink-500"></div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6">
+        <div class="max-w-2xl mx-auto">
+            <div class="swiper kartuSwiper h-[400px]">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide flex items-center justify-center">
+                        <div class="glass-card p-8 rounded-3xl text-center shadow-xl">
+                            <h3 class="text-3xl font-romantic text-pink-500 mb-4">Satu Bulan Sama Kamu</h3>
+                            <p class="text-gray-700 italic">"Makasih ya ayy!! Aku gatau lagi gimana mengekspresikan isi hati aku anjaii.Tapi aku bukan cuma seneng, mungkin keberuntunganku emang lagi bagus, sebenernya ga nyangka aku bisa dapetin kamu ayy.Kamu cantik,Lucu,Manis,Yang paling aku ga nyangka, ahhh sulit ayy, aku seneng banget bareng kamu.Jangan jaim-jaim ya ayy sama aku kedepanya, aku suka kalo kamu banyak mau, aku suka kalo kamu banyak minta ini itu, aku suka semuanya.Terus tetep sayang sayang sama aku ya ayy, jangan bosen!!Terus Ayy..Aku gapernah punya harapan apapun sama orang lain, tapi KAMU.Aku mau kita makin lengket, aku mau kita makin deket,pokoknya untuk hari-hari kedepanya aku mau kita makin klop ya ayy. Love youu pokoknya, jangan pernah pergi dari aku, aku pengen ngerayain setiap hari-hari istimewa bareng kamu.Sebenernya masih banyak yang ada di kepalaku tapi aku susah. Pokonya Happy Anniversary ya Sayangkuuu.Perasaanku ke kamu emang ga sebesar dunia apa seluas semesta.Tapi, duniaku jadi lebih baik pas kamu sama aku,dan juga apa yaa, pokoknya kamu segalanya buat aku. Terimakasih Banyakk Sayang!! Setiap hari ada kamu itu hal yang paling aku sukai....Slide Ayy"</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide flex items-center justify-center">
+                        <div class="glass-card p-8 rounded-3xl text-center shadow-xl">
+                            <h3 class="text-3xl font-romantic text-pink-500 mb-4">Mmmmuuuuuachhh</h3>
+                            <p class="text-gray-700 italic">"Kita usahain semuanya ya Ayy.Bareng-bareng kalo ada masalah atau apapun,bilang ya, kalo ada yang ga kamu suka dari aku, bilang, kalo aku ada salah jangan pergi dari aku ya Ayy. Pokonya semuanya kita usahain bareng-bareng."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 max-w-xl mx-auto mb-20">
+        <div class="glass-card p-8 rounded-3xl shadow-2xl">
+            <h3 class="text-3xl font-romantic text-pink-600 text-center mb-6">Aku mqu tauu gimana dari kamu ayy, terus aku mau tau awal suka sama aku ayy??Jelasin pokoknya</h3>
+            <div class="space-y-4">
+                <input type="text" id="nama" placeholder="Tulis nama aku.." class="w-full px-4 py-3 rounded-xl border border-pink-200 outline-none focus:ring-2 focus:ring-pink-400">
+                <textarea id="pesan" rows="4" placeholder="Tulis semuanya disini Ayy,SEMUA POKONYA ..." class="w-full px-4 py-3 rounded-xl border border-pink-200 outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+                <button onclick="kirimWA()" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 rounded-xl shadow-lg transition-all active:scale-95">
+                    Kirim ke WhatsApp Aku 🌸
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Sakura Falling Effect
+        const container = document.getElementById('sakura-container');
+        for (let i = 0; i < 30; i++) {
+            const leaf = document.createElement('div');
+            leaf.className = 'sakura';
+            leaf.style.left = Math.random() * 100 + 'vw';
+            leaf.style.width = Math.random() * 15 + 8 + 'px';
+            leaf.style.height = leaf.style.width;
+            leaf.style.animationDuration = Math.random() * 4 + 3 + 's';
+            leaf.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(leaf);
+        }
+
+        // Initialize Swipers
+        new Swiper(".photoSwiper", { loop: true, navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" }, autoplay: { delay: 3000 } });
+        new Swiper(".kartuSwiper", { pagination: { el: ".swiper-pagination" }, effect: "flip" });
+
+        // WhatsApp Function
+        function kirimWA() {
+            const nomor = "6285724025613"; // GANTI DENGAN NOMOR WA KAMU
+            const nama = document.getElementById('nama').value;
+            const pesan = document.getElementById('pesan').value;
+            if (nama && pesan) {
+                const link = `https://api.whatsapp.com/send?phone=${nomor}&text=Halo Sayang! 🌸%0ADari: ${nama}%0APesan: ${pesan}`;
+                window.open(link, '_blank');
+            } else { alert("Isi ya sayang!"); }
+        }
+    </script>
+</body>
+</html>
